@@ -1,0 +1,262 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+header {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 100px;
+    background-color: #4d3566;
+
+}
+
+nav {
+    text-align: center;
+
+}
+
+ul {
+    padding: 25px;
+}
+
+li {
+
+    display: inline;
+    margin-right: 60px;
+    list-style: none;
+}
+
+.menu {
+    color: #ece7f1;
+}
+
+img {
+    padding-left: 100px;
+}
+
+body {
+    background-color: #ece7f1;
+    font-family: "Montserrat", sans-serif;
+}
+
+.welcome {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5)), url("./image/chien-yorkshire-course-herbe.jpg");
+    height: 600px;
+}
+
+.text-welcome {
+    padding-top: 150px;
+    padding-left: 400px;
+    font-size: 4em;
+    color: #ece7f1;
+}
+
+.definition {
+    display: block;
+    text-align: center;
+    height: 30vh;
+
+    padding-top: 20;
+}
+
+.title-definition {
+    font-family: "Caveat", cursive;
+    font-weight: 600;
+    font-style: normal;
+    padding-top: 80px;
+    color: #4d3566;
+    font-size: 2em;
+}
+
+.text-definition,
+.text-love {
+    padding-top: 30px;
+
+}
+
+.presentation {
+    height: 90vh;
+    background-color: #916fae;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.first__presentation {
+    width: 28%;
+    height: 600px;
+}
+
+.title-presentation {
+    font-family: "Caveat", cursive;
+    font-weight: 600;
+    font-size: 3em;
+    padding-top: 50px;
+}
+
+.text-presentation,
+.text__presentation {
+    padding-top: 20px;
+}
+
+
+.presentation__img-container {
+    width: 50%;
+}
+
+.presentation__img-container img {
+    width: 80%;
+}
+
+
+.btn {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    color: #ece7f1;
+    border: 0;
+    background-color: #b17f4a;
+    border-radius: 90px;
+    margin-top: 100px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-right: 30px;
+    padding-left: 30px;
+}
+
+.note-editorial {
+    height: 40vh;
+    width: 100%;
+    background-image: url(image/FOND_OS.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-end;
+}
+
+.text__editorial {
+    font-family: "Caveat", cursive;
+    color: #b17f4a;
+    font-size: 2em;
+    text-align: center;
+    width: 40%;
+    margin-right: 500px;
+    margin-top: 30px;
+}
+
+.choice {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    align-items: center;
+    height: 60vh;
+}
+
+.choice1,
+.choice2,
+.choice3 {
+    width: 30%;
+}
+
+.choice1 img,
+.choice2 img,
+.choice3 img {
+    padding-left: 0;
+    border-radius: 50%;
+    border: 10px solid #4d3566;
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    margin: 30px;
+    margin-left: 150px;
+}
+
+.choice2 img {
+    margin-left: 154px;
+}
+h2 {
+    text-align: center;
+    padding-right: 60px;
+}
+
+.text__choice {
+    padding-left: 100px;
+    padding-top: 30px;
+    font-family: "Montserrat", sans-serif;
+    
+}
+
+.btn__choice1,
+.btn__choice2,
+.btn__choice3 {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    color: #ece7f1;
+    border: 0;
+    background-color: #4d3566;
+    border-radius: 90px;
+    margin-top: 100px;
+    margin-left: 200px;
+    padding-top: 10px;
+    padding-bottom: 30px;
+    padding-right: 30px;
+    padding-left: 30px;
+}
+
+.final {
+    height: 55vh;
+    background-image: url(image/chien-yorkshire-terrier-jardin.jpg);
+    background-repeat: no-repeat;
+}
+
+
+footer {
+    height: 16vh;
+    background-color: #4d3566;
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.contact {
+    padding-left: 250px;
+    padding-top: 20px;
+}
+
+.contact__finish {
+    padding-top: 10px;
+}
+
+.followme {
+    font-family: "Caveat", cursive;
+    color: #ece7f1;
+    font-size: 1.7em;
+    text-align: center;
+    
+}
+.finish {
+    width: 40%;
+    padding-top: 20px;
+}
+
+.logo__finish {
+    padding-left: 250px;
+    padding-top: 30px;
+    height: 130px;
+    padding-top: 20px;
+}
+
+svg {
+    height: 40px;
+}
+
+.svg__one {
+    padding-left: 318px;
+    margin-top: 20px;
+}
